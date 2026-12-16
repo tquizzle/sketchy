@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Themes: `theme midnight`, `theme cyberpunk`, `theme sunset`, `theme forest` and `theme lavender` next to `paper`, `whiteboard`, `blueprint` and `chalk`, for every pack. The viewer's toolbar, steps, sliders, download panel and tooltips follow the theme with readable contrast.
+
 ## [0.3.0] - 2026-11-30
 
 ### Added
