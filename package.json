@@ -66,7 +66,7 @@
     "@wokwi/elements": "1.9.2",
     "happy-dom": "21.0.4",
     "linkedom": "0.18.15",
-    "prettier": "3.9.9",
+    "prettier": "3.10.3",
     "roughjs": "4.6.6",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
